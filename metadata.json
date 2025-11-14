@@ -1,0 +1,7 @@
+{
+  "name": "Rakeeza - ركيزة",
+  "description": "A smart system using AI agents to analyze student data from virtual classrooms, providing performance analysis, recommendations, and summary reports for teachers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
